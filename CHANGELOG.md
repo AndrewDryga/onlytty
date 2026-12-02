@@ -2,6 +2,24 @@
 
 All notable changes to OnlyTTY are recorded here.
 
+## [0.4.25] - 2026-12-02
+
+The runner and the viewer are the same as in 0.4.24.
+
+### Security
+
+- The relay image now runs on Erlang/OTP 29.1.3, which fixes several
+  security issues in the runtime and its TLS library, on an updated Debian
+  13 base.
+- Update Bandit, the relay's web server, to 1.15.0. It fixes an issue
+  where a client could make the relay spend a lot of CPU time logging
+  HTTP/2 request trailers (GHSA-j9wq-h5xx-5qx5).
+
+### Changed
+
+- Update the relay's other dependencies, including hackney 4.12.4 and
+  Sentry 14.1.0.
+
 ## [0.4.24] - 2026-11-25
 
 - Tool guides now link to others in the same category. Search engines can identify each guide and the browser editing demo as an article.
